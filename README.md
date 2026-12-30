@@ -1,7 +1,7 @@
 # Let's code! 🚀
 
-- 🔭 I’m working on a shopify app.
-- 🌱 I’m currently learning Mobile Development with React Native + Python Web
+- 🔭 I’m working on fullstack development
+- 🌱 I’m currently learning Software Engineering management
 - 🤔 I’m looking for help with finding a new project to work on.
 - 📧 You can reach me at:
   - [email](mailto:me@jereme.me) | [Linkedin](https://linkedin.com/in/jeremecausing) | [Telegram](https://t.me/jeremejazz)
